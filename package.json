@@ -1,0 +1,30 @@
+{
+  "name": "flex-office-slack-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "swc src -d dist --strip-leading-paths",
+    "lint:fix": "biome check --fix .",
+    "format": "biome format --write ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Baptiste-hero/flex-office-slack-bot.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Baptiste-hero/flex-office-slack-bot/issues"
+  },
+  "homepage": "https://github.com/Baptiste-hero/flex-office-slack-bot#readme",
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.4",
+    "@swc-node/register": "^1.11.1",
+    "@swc/cli": "^0.8.1",
+    "@swc/core": "^1.15.26",
+    "@types/node": "^25.6.0",
+    "typescript": "^6.0.3"
+  }
+}
